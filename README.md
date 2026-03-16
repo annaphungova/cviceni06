@@ -1,1 +1,4 @@
-Cviceni 06
+# Cviceni 06
+
+### Analyza EKG
+### Prunik kruznic
